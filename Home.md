@@ -1,3 +1,3 @@
-Welcome to the OnlineSite wiki!
+This is just my resume page.
 
-This is a memo to remind me of my settings.
+This wiki is a memo to remind me of my settings.
